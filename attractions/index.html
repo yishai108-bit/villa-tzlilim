@@ -54,6 +54,7 @@ p{margin:0 0 10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .ph{aspect-ratio:16/10;background:#ece3d8;color:#a8968a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:14px}
+.pic{width:100%;aspect-ratio:16/10;object-fit:cover}
 .ph svg{width:40px;height:40px}
 .body{padding:18px 20px 16px}
 .kind{font-size:14px;font-weight:700;color:var(--title);margin:0}
@@ -80,67 +81,100 @@ footer{background:var(--band);border-top:1px solid var(--line);padding-block:30p
   <p>מה עושים בירוחם והסביבה? אספנו את המקומות שאנחנו מכירים ושמחים להמליץ עליהם לאורחים שלנו: סיורים, שטח, כוכבים, אוכל, יין וסדנאות. כולם במרחק נסיעה קצרה מהוילה.</p>
 </div></section>
 <section class="grp"><div class="wrap"><h2>טיולים ושטח</h2><div class="grid"><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <img class="pic" src="img/ofer.webp" alt="עופר המדבר" loading="lazy">
+  <div class="body">
+    <p class="kind">סיורים מודרכים · מצפה רמון והנגב</p>
+    <h3>עופר המדבר</h3>
+    <p>סיורים בנגב למי שאוהב ללכת, אבל לא יותר מדי. למשפחות, לצעירים ולצעירים ברוחם.</p>
+    <p class="links"><a href="https://oferhamidbar.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972522492688"><span class="phone">052-249-2688</span></a></p>
+  </div>
+</article><article class="card">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">סיורים מודרכים בירוחם · ירוחם</p>
     <h3>הירוחמי</h3>
     <p>סיורים מודרכים בירוחם ובסביבה, עם הסיפורים, האנשים והמקומות שהופכים את העיירה למיוחדת.</p>
     <p class="links"><a href="https://hazout.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972522542850"><span class="phone">052-254-2850</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו, לאשר מול העסק. חסרה תמונה</p>
   </div>
 </article><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
+  <div class="body">
+    <p class="kind">מורת דרך · רמת הנגב</p>
+    <h3>איריס ברזאני</h3>
+    <p>טיולים מודרכים ברמת הנגב, למשפחות ולקבוצות.</p>
+    <p class="links"><a href="https://irisbarazanitours.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972503016969"><span class="phone">050-301-6969</span></a></p>
+  </div>
+</article><article class="card">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
+  <div class="body">
+    <p class="kind">טיולים וחוויות · רמת הנגב</p>
+    <h3>חוויה נגבית</h3>
+    <p>טיולים וחוויות ברמת הנגב עם מיכה ארז.</p>
+    <p class="links"><a href="tel:+972503018642"><span class="phone">050-301-8642</span></a></p>
+  </div>
+</article><article class="card">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">רייזרים, ימי גיבוש ואירועי שטח · מצפה רמון</p>
     <h3>Shakavans</h3>
     <p>רכיבת רייזרים בשטח והפקת ימי גיבוש ואירועים במדבר, לקבוצות, חברים ומשפחות.</p>
     <p class="links"><a href="tel:+972504677482"><span class="phone">050-467-7482</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו. חסרים תמונה + אתר. הנחה לאורחי הוילה עוד לא אושרה</p>
+  </div>
+</article></div></div></section><section class="grp"><div class="wrap"><h2>רכיבה</h2><div class="grid"><article class="card">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
+  <div class="body">
+    <p class="kind">השכרת אופניים ורכיבות מודרכות · מצפה רמון</p>
+    <h3>גיאופן</h3>
+    <p>מרכז לרכיבה מדברית: השכרת אופניים לרכיבה עצמית או מודרכת, גם לקבוצות ולמשפחות עם ילדים.</p>
+    <p class="links"><a href="https://geofun.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972507833899"><span class="phone">050-783-3899</span></a></p>
   </div>
 </article></div></div></section><section class="grp"><div class="wrap"><h2>לילה במדבר</h2><div class="grid"><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
+  <div class="body">
+    <p class="kind">תצפיות כוכבים ברוח יהודית · מכתש רמון</p>
+    <h3>שמי השמים</h3>
+    <p>תצפיות כוכבים עם טלסקופים מקצועיים, הסברים על גרמי השמים וסיפורים מהמקורות. כשעתיים, מגיל 3, למשפחות, זוגות וקבוצות.</p>
+    <p class="links"><a href="https://shmi-hasamyim.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972552944622"><span class="phone">055-294-4622</span></a></p>
+  </div>
+</article><article class="card">
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">תצפית כוכבים · ירוחם</p>
     <h3>Desert&amp;Sky</h3>
     <p>תצפיות כוכבים בשמי המדבר החשוכים, עם טלסקופים והסבר על מה שרואים למעלה.</p>
     <p class="links"><a href="https://cassiopeia-desert.com/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972526176914"><span class="phone">052-617-6914</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו, לאשר מול העסק. חסרה תמונה</p>
   </div>
 </article></div></div></section><section class="grp"><div class="wrap"><h2>אוכל ויין</h2><div class="grid"><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">אירוח בדואי ואוכל · אזור ירוחם</p>
     <h3>פיוז&#x27;ן במדבר</h3>
-    <p>חוויית אירוח בדואית אותנטית לקבוצות, משפחות ומטיילים: ארוחות בדואיות מסורתיות (מנסף, פיתות בדואיות, סלטים טריים), סדנאות ומפגש עם התרבות הבדואית, ליד מכתש ירוחם ונחל חתירה.</p>
+    <p>חוויית אירוח בדואית לקבוצות, משפחות ומטיילים: ארוחות בדואיות מסורתיות (מנסף, פיתות בדואיות, סלטים טריים), סדנאות ומפגש עם התרבות הבדואית, ליד מכתש ירוחם ונחל חתירה.</p>
     <p class="links"><a href="tel:+972545753191"><span class="phone">054-575-3191</span></a></p>
-    <p class="todo">טיוטה: התיאור מהעסק (קוצר). חסרה תמונה. אין אתר, רק פייסבוק</p>
   </div>
 </article><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">יקב, טעימות ואוכל · ירוחם</p>
     <h3>כרם ירוחם</h3>
     <p>כרם ויקב בירוחם, עם טעימות יין ואירוח. מתאים במיוחד לקבוצות מבוגרים.</p>
     <p class="links"><a href="https://kyerucham.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972549749192"><span class="phone">054-974-9192</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו, לאשר מול דגנית. חסרה תמונה</p>
   </div>
 </article></div></div></section><section class="grp"><div class="wrap"><h2>סדנאות ויצירה</h2><div class="grid"><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">סדנאות אמנות · ירוחם</p>
     <h3>סטודיו סוט קייס</h3>
     <p>סטודיו לאמנות בירוחם עם סדנאות יצירה לקבוצות, משפחות וזוגות.</p>
     <p class="links"><a href="https://suit-case.co/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972547001181"><span class="phone">054-700-1181</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו, לאשר מול העסק. חסרה תמונה</p>
   </div>
 </article><article class="card">
-  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg><span>תמונה בדרך</span></div>
+  <div class="ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div>
   <div class="body">
     <p class="kind">סדנאות אריחים וימי גיבוש · ירוחם</p>
     <h3>זואק</h3>
     <p>סדנאות עיצוב אריחים בירוחם, לקבוצות, משפחות וימי גיבוש. כל אחד יוצא עם אריח שעיצב בעצמו.</p>
     <p class="links"><a href="https://zuak.co.il/" target="_blank" rel="noopener">לאתר</a> · <a href="tel:+972555694546"><span class="phone">055-569-4546</span></a></p>
-    <p class="todo">טיוטה: תיאור: ניסוח שלנו. חסרה תמונה. אושרו רק ב-17.12</p>
   </div>
 </article></div></div></section>
 <section class="note"><div class="wrap">
